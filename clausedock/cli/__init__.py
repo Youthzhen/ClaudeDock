@@ -1,0 +1,1 @@
+"""ClaudeDock CLI package."""
